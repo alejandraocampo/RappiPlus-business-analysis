@@ -1,24 +1,67 @@
-RappiPlus | Análisis de negocio y toma de decisiones
+# RappiPlus | Análisis de negocio y toma de decisiones
 
-Python · SQL · Power BI · pandas · Estadística
+**Herramientas:** Python · SQL · Power BI · pandas · NumPy · SciPy
 
-Objetivo
+## 1. Descripción del proyecto
 
-Evaluar el desempeño comercial de RappiPlus mediante el análisis de rentabilidad, comportamiento de usuarios, conversión y retención, con el propósito de identificar oportunidades de mejora para el negocio.
+Este proyecto tiene como objetivo analizar el desempeño comercial de RappiPlus y evaluar el comportamiento de sus usuarios, con el fin de identificar oportunidades de mejora en la rentabilidad, el proceso de compra y la retención de clientes.
 
-Trabajo realizado
-- Limpieza y validación de datos de pedidos, catálogo y marketing con Python.
-- Análisis de ingresos, costos, utilidad y margen.
-- Construcción de embudos de conversión y análisis de retención por cohortes con SQL.
-- Evaluación estadística de una prueba A/B.
-- Desarrollo de un dashboard interactivo en Power BI.
+El análisis integra herramientas de Python, SQL y Power BI para transformar datos en información útil para la toma de decisiones.
 
-Principales hallazgos
-- Se identificó una caída importante entre el inicio del checkout y el registro de información de pago.
-- La conversión final del embudo fue aproximadamente del 49%.
-- La prueba A/B no mostró diferencias estadísticamente significativas entre las dos versiones evaluadas.
-- El análisis financiero reportó ingresos de aproximadamente $51,98 millones y un margen de utilidad del 17,01%, calculado sobre los registros con costos disponibles.
+## 2. Análisis realizado
 
-Conclusión
+- **Preparación de datos:** limpieza, transformación y validación de datos de pedidos, catálogo y marketing con Python.
+- **Rentabilidad:** análisis de ingresos, costos, utilidad, margen y gasto en marketing.
+- **Embudo de conversión:** análisis de las etapas del proceso de compra mediante consultas SQL.
+- **Retención:** análisis de cohortes para evaluar la actividad de los usuarios a lo largo del tiempo.
+- **Prueba A/B:** evaluación estadística de dos versiones de la interfaz de checkout.
+- **Visualización:** desarrollo de un dashboard interactivo en Power BI.
 
-El análisis permitió identificar oportunidades de mejora en el proceso de pago y evaluar con evidencia estadística el efecto de los cambios en la interfaz.
+## 3. Principales resultados
+
+- Ingresos reportados: **$51,976,045.90**.
+- Utilidad reportada: **$8,840,293.43**.
+- Margen de utilidad calculado: **17.01%**.
+- Ticket promedio: **$2,081.87**.
+- Conversión final del embudo: **49%**.
+- La mayor pérdida de usuarios ocurrió entre el inicio del checkout y el registro de la información de pago.
+- La prueba A/B no mostró diferencias estadísticamente significativas entre las versiones evaluadas.
+
+*Nota metodológica: para el cálculo de utilidad y margen se excluyeron 30 registros que no tenían información de costos disponible.*
+
+## 4. Dashboard en Power BI
+
+El informe contiene tres secciones:
+
+- **Overview:** indicadores generales de desempeño comercial.
+- **Detalle:** análisis de ingresos por país y comportamiento de productos.
+- **Pedidos:** consulta detallada de pedidos mediante navegación drill-through.
+
+### Vista general
+
+![Dashboard RappiPlus - Overview](images/rappiplus-overview.png)
+
+### Análisis detallado
+
+![Dashboard RappiPlus - Detalle](images/rappiplus-detail.png)
+
+### Análisis de pedidos
+
+![Dashboard RappiPlus - Pedidos](images/rappiplus-orders.png)
+
+## 5. Herramientas utilizadas
+
+- Python: pandas, NumPy y análisis estadístico.
+- SQL: consultas, CTE, JOIN y análisis de conversión y retención.
+- Power BI: visualización de datos y dashboard interactivo.
+
+## 6. Conclusiones
+
+El análisis permitió identificar puntos de fricción en el proceso de compra, evaluar el comportamiento de los usuarios y estudiar la rentabilidad del negocio. Los resultados ofrecen información para orientar futuras mejoras en el proceso de checkout y en la experiencia de los clientes.
+
+## 7. Estructura del repositorio
+
+- `data/`: datos utilizados en el análisis (cuando su publicación está permitida).
+- `notebooks/`: análisis desarrollado en Python / consultas para el embudo y las cohortes.
+- `dashboard/`: archivo de Power BI.
+- `images/`: capturas del dashboard.
