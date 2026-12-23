@@ -19,10 +19,11 @@ El análisis integra herramientas de Python, SQL y Power BI para transformar dat
 
 ## 3. Principales resultados
 
-- Ingresos reportados: **$51,976,045.90**.
-- Utilidad reportada: **$8,840,293.43**.
-- Margen de utilidad calculado: **17.01%**.
-- Ticket promedio: **$2,081.87**.
+- Ingresos reportados: **$9,645,056.90**.
+- Profit: **$2,927,902.36**.
+- Margen de utilidad: **30.4%**.
+- Ticket promedio: **$385.96**.
+- Producto mas vendido: Vacuum-Pro-Black
 - Conversión final del embudo: **49%**.
 - La mayor pérdida de usuarios ocurrió entre el inicio del checkout y el registro de la información de pago.
 - La prueba A/B no mostró diferencias estadísticamente significativas entre las versiones evaluadas.
